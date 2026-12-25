@@ -111,7 +111,6 @@ int	main(void)
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=TomLifey&bg_color=0D1117&color=58A6FF&line=3FB950&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
 
 <br/>
 
